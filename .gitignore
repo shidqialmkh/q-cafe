@@ -1,0 +1,19 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# File model YOLO (otomatis terunduh saat dijalankan)
+*.pt
+
+# Temporary files
+*.tmp

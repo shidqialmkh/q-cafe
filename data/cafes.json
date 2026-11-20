@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cafe_1",
+    "nama": "Kantin Fasilkom (Pacil)",
+    "lokasi_gedung": "Fakultas Ilmu Komputer",
+    "x_coord": 100,
+    "y_coord": 150,
+    "jumlah_antrean": 14,
+    "kasir_aktif": 2,
+    "total_kasir": 3,
+    "rata_waktu_layanan_menit": 2.5,
+    "kapasitas_maks_antrean": 20,
+    "terakhir_diperbarui": "2026-11-20 12:15:00"
+  },
+  {
+    "id": "cafe_2",
+    "nama": "Kopi & Toast Gedung Baru",
+    "lokasi_gedung": "Gedung Baru Fasilkom",
+    "x_coord": 140,
+    "y_coord": 180,
+    "jumlah_antrean": 4,
+    "kasir_aktif": 2,
+    "total_kasir": 2,
+    "rata_waktu_layanan_menit": 3.0,
+    "kapasitas_maks_antrean": 15,
+    "terakhir_diperbarui": "2026-11-20 12:16:00"
+  },
+  {
+    "id": "cafe_3",
+    "nama": "Cafe Perpustakaan Pusat",
+    "lokasi_gedung": "Perpustakaan Pusat UI",
+    "x_coord": 320,
+    "y_coord": 260,
+    "jumlah_antrean": 18,
+    "kasir_aktif": 2,
+    "total_kasir": 4,
+    "rata_waktu_layanan_menit": 3.5,
+    "kapasitas_maks_antrean": 25,
+    "terakhir_diperbarui": "2026-11-20 12:14:00"
+  },
+  {
+    "id": "cafe_4",
+    "nama": "Kantin Rumpun Ilmu Kesehatan (RIK)",
+    "lokasi_gedung": "Gedung RIK",
+    "x_coord": 220,
+    "y_coord": 110,
+    "jumlah_antrean": 6,
+    "kasir_aktif": 3,
+    "total_kasir": 3,
+    "rata_waktu_layanan_menit": 2.0,
+    "kapasitas_maks_antrean": 20,
+    "terakhir_diperbarui": "2026-11-20 12:17:00"
+  },
+  {
+    "id": "cafe_5",
+    "nama": "Corner Cafe FIB",
+    "lokasi_gedung": "Fakultas Ilmu Pengetahuan Budaya",
+    "x_coord": 410,
+    "y_coord": 300,
+    "jumlah_antrean": 8,
+    "kasir_aktif": 2,
+    "total_kasir": 2,
+    "rata_waktu_layanan_menit": 2.5,
+    "kapasitas_maks_antrean": 15,
+    "terakhir_diperbarui": "2026-11-20 12:12:00"
+  }
+]
