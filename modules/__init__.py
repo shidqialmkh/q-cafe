@@ -1,1 +1,1 @@
-# Paket modul untuk proyek Smart Cafe Queue (DDP1 Kelompok 2)
+"""Modul inti Q-Cafe untuk deteksi antrean, estimasi waktu tunggu, rekomendasi gerai, dan analitik."""

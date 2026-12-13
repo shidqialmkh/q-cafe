@@ -10,6 +10,7 @@
     "total_kasir": 3,
     "rata_waktu_layanan_menit": 2.5,
     "kapasitas_maks_antrean": 20,
+    "sumber_data": "simulasi",
     "terakhir_diperbarui": "2026-11-20 12:15:00"
   },
   {
@@ -23,6 +24,7 @@
     "total_kasir": 2,
     "rata_waktu_layanan_menit": 3.0,
     "kapasitas_maks_antrean": 15,
+    "sumber_data": "simulasi",
     "terakhir_diperbarui": "2026-11-20 12:16:00"
   },
   {
@@ -36,6 +38,7 @@
     "total_kasir": 4,
     "rata_waktu_layanan_menit": 3.5,
     "kapasitas_maks_antrean": 25,
+    "sumber_data": "simulasi",
     "terakhir_diperbarui": "2026-11-20 12:14:00"
   },
   {
@@ -49,6 +52,7 @@
     "total_kasir": 3,
     "rata_waktu_layanan_menit": 2.0,
     "kapasitas_maks_antrean": 20,
+    "sumber_data": "simulasi",
     "terakhir_diperbarui": "2026-11-20 12:17:00"
   },
   {
@@ -62,6 +66,7 @@
     "total_kasir": 2,
     "rata_waktu_layanan_menit": 2.5,
     "kapasitas_maks_antrean": 15,
+    "sumber_data": "simulasi",
     "terakhir_diperbarui": "2026-11-20 12:12:00"
   }
 ]

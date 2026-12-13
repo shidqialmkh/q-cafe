@@ -8,49 +8,219 @@ timestamp,cafe_id,nama_cafe,hari,jam,jumlah_antrean
 2026-11-16 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Senin,14,10
 2026-11-16 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Senin,15,7
 2026-11-16 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Senin,16,4
-2026-11-17 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,8,4
+2026-11-17 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,8,3
 2026-11-17 09:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,9,7
-2026-11-17 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,10,11
+2026-11-17 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,10,10
 2026-11-17 11:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,11,16
 2026-11-17 12:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,12,25
-2026-11-17 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,13,19
-2026-11-17 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,14,12
+2026-11-17 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,13,20
+2026-11-17 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,14,11
 2026-11-17 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,15,8
-2026-11-17 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,16,5
-2026-11-18 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,8,2
+2026-11-17 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Selasa,16,4
+2026-11-18 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,8,3
 2026-11-18 09:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,9,5
 2026-11-18 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,10,8
 2026-11-18 11:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,11,13
 2026-11-18 12:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,12,20
-2026-11-18 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,13,15
+2026-11-18 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,13,16
 2026-11-18 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,14,9
 2026-11-18 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,15,6
-2026-11-18 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,16,3
-2026-11-19 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,8,5
-2026-11-19 09:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,9,8
-2026-11-19 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,10,12
-2026-11-19 11:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,11,17
+2026-11-18 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Rabu,16,4
+2026-11-19 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,8,3
+2026-11-19 09:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,9,6
+2026-11-19 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,10,10
+2026-11-19 11:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,11,15
 2026-11-19 12:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,12,24
-2026-11-19 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,13,20
+2026-11-19 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,13,19
 2026-11-19 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,14,11
-2026-11-19 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,15,7
+2026-11-19 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,15,8
 2026-11-19 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Kamis,16,4
 2026-11-20 08:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,8,3
 2026-11-20 09:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,9,6
-2026-11-20 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,10,10
-2026-11-20 11:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,11,19
+2026-11-20 10:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,10,9
+2026-11-20 11:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,11,13
 2026-11-20 12:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,12,14
 2026-11-20 13:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,13,21
-2026-11-20 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,14,12
-2026-11-20 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,15,6
-2026-11-20 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,16,3
-2026-11-16 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,12,10
+2026-11-20 14:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,14,10
+2026-11-20 15:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,15,7
+2026-11-20 16:00:00,cafe_1,Kantin Fasilkom (Pacil),Jumat,16,4
+2026-11-16 08:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,8,5
+2026-11-16 09:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,9,9
+2026-11-16 10:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,10,8
+2026-11-16 11:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,11,7
+2026-11-16 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,12,11
+2026-11-16 13:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,13,9
+2026-11-16 14:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,14,8
+2026-11-16 15:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,15,6
+2026-11-16 16:00:00,cafe_2,Kopi & Toast Gedung Baru,Senin,16,4
+2026-11-17 08:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,8,6
+2026-11-17 09:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,9,10
+2026-11-17 10:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,10,9
+2026-11-17 11:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,11,8
 2026-11-17 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,12,12
-2026-11-18 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,12,8
-2026-11-19 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,12,11
-2026-11-20 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,12,7
+2026-11-17 13:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,13,10
+2026-11-17 14:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,14,9
+2026-11-17 15:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,15,7
+2026-11-17 16:00:00,cafe_2,Kopi & Toast Gedung Baru,Selasa,16,4
+2026-11-18 08:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,8,4
+2026-11-18 09:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,9,8
+2026-11-18 10:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,10,7
+2026-11-18 11:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,11,6
+2026-11-18 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,12,10
+2026-11-18 13:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,13,8
+2026-11-18 14:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,14,7
+2026-11-18 15:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,15,5
+2026-11-18 16:00:00,cafe_2,Kopi & Toast Gedung Baru,Rabu,16,4
+2026-11-19 08:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,8,5
+2026-11-19 09:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,9,10
+2026-11-19 10:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,10,9
+2026-11-19 11:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,11,8
+2026-11-19 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,12,12
+2026-11-19 13:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,13,10
+2026-11-19 14:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,14,9
+2026-11-19 15:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,15,6
+2026-11-19 16:00:00,cafe_2,Kopi & Toast Gedung Baru,Kamis,16,4
+2026-11-20 08:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,8,5
+2026-11-20 09:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,9,9
+2026-11-20 10:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,10,8
+2026-11-20 11:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,11,7
+2026-11-20 12:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,12,8
+2026-11-20 13:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,13,10
+2026-11-20 14:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,14,8
+2026-11-20 15:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,15,6
+2026-11-20 16:00:00,cafe_2,Kopi & Toast Gedung Baru,Jumat,16,4
+2026-11-16 08:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,8,2
+2026-11-16 09:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,9,5
+2026-11-16 10:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,10,10
+2026-11-16 11:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,11,16
 2026-11-16 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,12,24
-2026-11-17 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,12,26
-2026-11-18 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,12,21
-2026-11-19 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,12,25
+2026-11-16 13:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,13,21
+2026-11-16 14:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,14,17
+2026-11-16 15:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,15,13
+2026-11-16 16:00:00,cafe_3,Cafe Perpustakaan Pusat,Senin,16,8
+2026-11-17 08:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,8,2
+2026-11-17 09:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,9,6
+2026-11-17 10:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,10,11
+2026-11-17 11:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,11,18
+2026-11-17 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,12,27
+2026-11-17 13:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,13,24
+2026-11-17 14:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,14,19
+2026-11-17 15:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,15,15
+2026-11-17 16:00:00,cafe_3,Cafe Perpustakaan Pusat,Selasa,16,9
+2026-11-18 08:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,8,2
+2026-11-18 09:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,9,4
+2026-11-18 10:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,10,9
+2026-11-18 11:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,11,14
+2026-11-18 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,12,22
+2026-11-18 13:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,13,19
+2026-11-18 14:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,14,15
+2026-11-18 15:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,15,12
+2026-11-18 16:00:00,cafe_3,Cafe Perpustakaan Pusat,Rabu,16,7
+2026-11-19 08:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,8,2
+2026-11-19 09:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,9,5
+2026-11-19 10:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,10,11
+2026-11-19 11:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,11,17
+2026-11-19 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,12,26
+2026-11-19 13:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,13,23
+2026-11-19 14:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,14,18
+2026-11-19 15:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,15,14
+2026-11-19 16:00:00,cafe_3,Cafe Perpustakaan Pusat,Kamis,16,9
+2026-11-20 08:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,8,2
+2026-11-20 09:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,9,5
+2026-11-20 10:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,10,10
+2026-11-20 11:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,11,15
 2026-11-20 12:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,12,18
+2026-11-20 13:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,13,24
+2026-11-20 14:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,14,16
+2026-11-20 15:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,15,12
+2026-11-20 16:00:00,cafe_3,Cafe Perpustakaan Pusat,Jumat,16,8
+2026-11-16 08:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,8,4
+2026-11-16 09:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,9,7
+2026-11-16 10:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,10,10
+2026-11-16 11:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,11,15
+2026-11-16 12:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,12,19
+2026-11-16 13:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,13,14
+2026-11-16 14:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,14,8
+2026-11-16 15:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,15,5
+2026-11-16 16:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Senin,16,3
+2026-11-17 08:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,8,4
+2026-11-17 09:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,9,8
+2026-11-17 10:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,10,11
+2026-11-17 11:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,11,17
+2026-11-17 12:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,12,21
+2026-11-17 13:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,13,16
+2026-11-17 14:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,14,9
+2026-11-17 15:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,15,6
+2026-11-17 16:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Selasa,16,3
+2026-11-18 08:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,8,4
+2026-11-18 09:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,9,6
+2026-11-18 10:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,10,9
+2026-11-18 11:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,11,14
+2026-11-18 12:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,12,17
+2026-11-18 13:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,13,13
+2026-11-18 14:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,14,7
+2026-11-18 15:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,15,4
+2026-11-18 16:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Rabu,16,3
+2026-11-19 08:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,8,4
+2026-11-19 09:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,9,8
+2026-11-19 10:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,10,11
+2026-11-19 11:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,11,16
+2026-11-19 12:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,12,21
+2026-11-19 13:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,13,15
+2026-11-19 14:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,14,9
+2026-11-19 15:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,15,5
+2026-11-19 16:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Kamis,16,3
+2026-11-20 08:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,8,4
+2026-11-20 09:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,9,7
+2026-11-20 10:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,10,10
+2026-11-20 11:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,11,14
+2026-11-20 12:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,12,12
+2026-11-20 13:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,13,16
+2026-11-20 14:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,14,8
+2026-11-20 15:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,15,5
+2026-11-20 16:00:00,cafe_4,Kantin Rumpun Ilmu Kesehatan (RIK),Jumat,16,3
+2026-11-16 08:00:00,cafe_5,Corner Cafe FIB,Senin,8,2
+2026-11-16 09:00:00,cafe_5,Corner Cafe FIB,Senin,9,4
+2026-11-16 10:00:00,cafe_5,Corner Cafe FIB,Senin,10,7
+2026-11-16 11:00:00,cafe_5,Corner Cafe FIB,Senin,11,11
+2026-11-16 12:00:00,cafe_5,Corner Cafe FIB,Senin,12,15
+2026-11-16 13:00:00,cafe_5,Corner Cafe FIB,Senin,13,13
+2026-11-16 14:00:00,cafe_5,Corner Cafe FIB,Senin,14,9
+2026-11-16 15:00:00,cafe_5,Corner Cafe FIB,Senin,15,6
+2026-11-16 16:00:00,cafe_5,Corner Cafe FIB,Senin,16,3
+2026-11-17 08:00:00,cafe_5,Corner Cafe FIB,Selasa,8,2
+2026-11-17 09:00:00,cafe_5,Corner Cafe FIB,Selasa,9,4
+2026-11-17 10:00:00,cafe_5,Corner Cafe FIB,Selasa,10,8
+2026-11-17 11:00:00,cafe_5,Corner Cafe FIB,Selasa,11,12
+2026-11-17 12:00:00,cafe_5,Corner Cafe FIB,Selasa,12,17
+2026-11-17 13:00:00,cafe_5,Corner Cafe FIB,Selasa,13,15
+2026-11-17 14:00:00,cafe_5,Corner Cafe FIB,Selasa,14,10
+2026-11-17 15:00:00,cafe_5,Corner Cafe FIB,Selasa,15,7
+2026-11-17 16:00:00,cafe_5,Corner Cafe FIB,Selasa,16,3
+2026-11-18 08:00:00,cafe_5,Corner Cafe FIB,Rabu,8,2
+2026-11-18 09:00:00,cafe_5,Corner Cafe FIB,Rabu,9,4
+2026-11-18 10:00:00,cafe_5,Corner Cafe FIB,Rabu,10,6
+2026-11-18 11:00:00,cafe_5,Corner Cafe FIB,Rabu,11,10
+2026-11-18 12:00:00,cafe_5,Corner Cafe FIB,Rabu,12,14
+2026-11-18 13:00:00,cafe_5,Corner Cafe FIB,Rabu,13,12
+2026-11-18 14:00:00,cafe_5,Corner Cafe FIB,Rabu,14,8
+2026-11-18 15:00:00,cafe_5,Corner Cafe FIB,Rabu,15,5
+2026-11-18 16:00:00,cafe_5,Corner Cafe FIB,Rabu,16,3
+2026-11-19 08:00:00,cafe_5,Corner Cafe FIB,Kamis,8,2
+2026-11-19 09:00:00,cafe_5,Corner Cafe FIB,Kamis,9,4
+2026-11-19 10:00:00,cafe_5,Corner Cafe FIB,Kamis,10,8
+2026-11-19 11:00:00,cafe_5,Corner Cafe FIB,Kamis,11,12
+2026-11-19 12:00:00,cafe_5,Corner Cafe FIB,Kamis,12,16
+2026-11-19 13:00:00,cafe_5,Corner Cafe FIB,Kamis,13,14
+2026-11-19 14:00:00,cafe_5,Corner Cafe FIB,Kamis,14,10
+2026-11-19 15:00:00,cafe_5,Corner Cafe FIB,Kamis,15,6
+2026-11-19 16:00:00,cafe_5,Corner Cafe FIB,Kamis,16,3
+2026-11-20 08:00:00,cafe_5,Corner Cafe FIB,Jumat,8,2
+2026-11-20 09:00:00,cafe_5,Corner Cafe FIB,Jumat,9,4
+2026-11-20 10:00:00,cafe_5,Corner Cafe FIB,Jumat,10,7
+2026-11-20 11:00:00,cafe_5,Corner Cafe FIB,Jumat,11,10
+2026-11-20 12:00:00,cafe_5,Corner Cafe FIB,Jumat,12,10
+2026-11-20 13:00:00,cafe_5,Corner Cafe FIB,Jumat,13,15
+2026-11-20 14:00:00,cafe_5,Corner Cafe FIB,Jumat,14,9
+2026-11-20 15:00:00,cafe_5,Corner Cafe FIB,Jumat,15,6
+2026-11-20 16:00:00,cafe_5,Corner Cafe FIB,Jumat,16,3

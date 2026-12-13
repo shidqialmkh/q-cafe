@@ -1,70 +1,68 @@
-# ☕ Q-Cafe — Smart Campus Cafe Queue & Recommendation System
+# Q-Cafe
 
-**Proyek Dasar-Dasar Pemrograman 1 (DDP1 - D) | Kelompok 2**  
-Fakultas Ilmu Komputer, Universitas Indonesia — Semester Gasal 2026/2027
+Q-Cafe adalah aplikasi web berbasis Streamlit untuk memantau panjang antrean gerai makan kampus, menghitung perkiraan waktu tunggu pelayanan, serta merekomendasikan gerai tercepat berdasarkan kombinasi jarak jalan kaki dan durasi antre.
 
----
+## Cara Kerja
 
-## 📌 Latar Belakang Masalah
-Di lingkungan kampus, cafe dan kantin sering mengalami penumpukan antrean pada jam istirahat dan makan siang. Mahasiswa kesulitan mengetahui kondisi antrean maupun estimasi waktu tunggu sebelum datang langsung ke lokasi. Di sisi lain, pengelola cafe kesulitan memantau kepadatan antrean secara *real-time* dan menganalisis pola jam sibuk (*peak hours*).
+Aplikasi menggabungkan empat komponen yang saling terhubung melalui penyimpanan JSON dan CSV lokal:
 
-## 💡 Solusi & 4 Fitur Utama
-1. **Automatic Queue Detection (`modules/detector.py`)**: Mendeteksi serta menghitung jumlah orang yang sedang mengantre secara otomatis menggunakan **OpenCV & YOLOv8** dari video rekaman (`.mp4`), webcam laptop, maupun simulasi area antrean (*Region of Interest / ROI*).
-2. **Waiting Time Prediction (`modules/predictor.py`)**: Memperkirakan waktu tunggu pelayanan berdasarkan jumlah antrean, rata-rata waktu pelayanan per pelanggan, dan jumlah kasir aktif.
-3. **Smart Cafe Recommendation (`modules/recommender.py`)**: Merekomendasikan cafe alternatif terbaik berdasarkan kombinasi jarak jalan kaki dari lokasi mahasiswa dan estimasi waktu tunggu.
-4. **Peak Hour Analytics (`modules/analytics.py`)**: Menganalisis riwayat antrean menggunakan **Pandas & Plotly** untuk menampilkan jam tersibuk, hari terpadat, dan grafik perbandingan keramaian antar hari.
+1. `modules/detector.py` mendeteksi orang (`person`, kelas COCO 0) menggunakan OpenCV dan YOLOv8 pada rekaman video (`.mp4`, `.mov`, `.avi`) atau tangkapan webcam. Inferensi dijalankan pada citra murni sebelum batas *Region of Interest* (ROI) digambar, lalu posisi berdiri dihitung pada titik 80% tinggi kotak deteksi. Untuk pemrosesan video, jumlah akhir dihaluskan menggunakan median dari 10 sampel frame terakhir agar hasil tidak terdistorsi oleh kedipan deteksi pada satu frame.
+2. `modules/predictor.py` memperkirakan waktu tunggu dalam satuan menit dari jumlah orang mengantre, durasi rata-rata pelayanan per orang, dan jumlah kasir aktif:
+   ```text
+   waktu_tunggu_menit = (jumlah_antrean * rata_waktu_layanan_menit) / kasir_aktif
+   ```
+3. `modules/recommender.py` menghitung jarak Euclidean dari titik keberangkatan pengguna ke setiap gerai (kecepatan jalan kaki 70 meter/menit) dan mengurutkan gerai dalam batas radius berdasarkan bobot waktu jalan serta waktu antre.
+4. `modules/analytics.py` menormalisasi catatan `data/queue_history.csv` ke dalam slot `(cafe_id, tanggal, jam)` sebelum menghitung jam tersibuk, jam paling lengang, serta perbandingan rata-rata dan puncak antrean harian di Plotly.
 
----
-
-## 🗂️ Struktur Folder Proyek
+## Struktur Direktori
 
 ```text
-smart-cafe-queue/
-├── app.py                     # Aplikasi Web utama berbasis Streamlit
-├── requirements.txt           # Daftar library Python yang dibutuhkan
-├── README.md                  # Dokumentasi proyek
+q-cafe/
+├── app.py                     # Antarmuka web Streamlit (mode terang & gelap)
+├── DESIGN.md                  # Spesifikasi visual Clean Transit Board & rasio kontras WCAG AA
+├── requirements.txt           # Daftar dependensi Python
+├── README.md                  # Dokumentasi repositori
+├── .streamlit/
+│   └── config.toml            # Konfigurasi tema dasar Streamlit
 ├── data/
-│   ├── cafes.json             # Data status real-time cafe & kasir aktif
-│   └── queue_history.csv      # Data riwayat antrean untuk Peak Hour Analytics
+│   ├── cafes.json             # Status antrean, kasir aktif, durasi layanan, dan sumber data
+│   └── queue_history.csv      # Catatan riwayat antrean per jam
 └── modules/
     ├── __init__.py
-    ├── detector.py            # Fitur 1: Automatic Queue Detection (OpenCV + YOLOv8)
-    ├── predictor.py           # Fitur 2: Waiting Time Prediction & status kepadatan
-    ├── recommender.py         # Fitur 3: Smart Cafe Recommendation (Jarak + Waktu)
-    ├── analytics.py           # Fitur 4: Peak Hour Analytics (Pandas DataFrame)
-    └── database.py            # Fungsi baca/simpan JSON dan pencatatan CSV
+    ├── analytics.py           # Agregasi jam sibuk dan perbandingan harian
+    ├── database.py            # Pembacaan/penulisan atomik JSON, pencatatan CSV, dan reset sampel
+    ├── detector.py            # Deteksi YOLOv8 dalam batas ROI serta kanvas simulasi
+    ├── predictor.py           # Estimasi menit tunggu dan kategori kepadatan
+    └── recommender.py         # Perhitungan jarak jalan kaki dan skor rekomendasi
 ```
 
----
+## Dataset Contoh & Label Sumber Data
 
-## 👥 Pembagian Tugas Kelompok (3 Anggota)
+Secara bawaan, `data/cafes.json` dan `data/queue_history.csv` memuat data simulasi awal untuk lima lokasi gerai di lingkungan kampus (225 baris baseline Senin sampai Jumat pukul 08:00 hingga 16:00). Setiap gerai menampilkan label asal angkanya secara terbuka di papan jadwal:
 
-Agar setiap anggota berkontribusi aktif di GitHub (20% bobot penilaian) dan memahami kode secara mendalam:
+- `SIMULASI` menandakan angka bawaan contoh atau hasil uji coba dari slider simulasi ROI.
+- `KAMERA` menandakan angka hasil perhitungan YOLOv8 dari berkas video atau tangkapan webcam.
+- `PENGELOLA` menandakan angka yang diperbarui melalui Panel Operasional Gerai.
 
-| Anggota | Tanggung Jawab Modul & Fitur | File Utama yang Dikerjakan |
-| :--- | :--- | :--- |
-| **Anggota 1** | **Computer Vision & Camera Integration**: Deteksi orang dengan YOLOv8 + OpenCV, pembatasan kotak ROI antrean, pemrosesan input `.mp4` & webcam. | `modules/detector.py` & bagian halaman kamera di `app.py` |
-| **Anggota 2** | **Core Algorithm & Data Management**: Rumus *Waiting Time Prediction*, algoritma *Smart Cafe Recommendation* (perhitungan jarak & skor), serta manajemen data JSON/CSV. | `modules/predictor.py`, `modules/recommender.py`, `modules/database.py`, `data/cafes.json` |
-| **Anggota 3** | **Web UI & Peak Hour Analytics**: Pengolahan data historis dengan Pandas, visualisasi grafik jam/hari sibuk dengan Plotly, dan integrasi antarmuka Streamlit. | `modules/analytics.py`, `app.py`, `data/queue_history.csv` |
+Tombol **Pulihkan Data Contoh** di panel samping dapat digunakan kapan saja untuk mengembalikan `data/cafes.json` ke kondisi awal.
 
----
+## Menjalankan Aplikasi
 
-## 🚀 Cara Menjalankan Proyek di Laptop
-
-1. **Buat dan aktifkan Virtual Environment (disarankan):**
+1. Buat dan aktifkan *virtual environment*:
    ```bash
    python3 -m venv .venv
-   source .venv/bin/activate   # Untuk Mac/Linux
-   # atau: .venv\Scripts\activate  (Untuk Windows)
+   source .venv/bin/activate
    ```
+   Pada Windows PowerShell, jalankan `.venv\Scripts\Activate.ps1`.
 
-2. **Instal semua library yang dibutuhkan:**
+2. Pasang seluruh paket yang dibutuhkan:
    ```bash
    pip install -r requirements.txt
    ```
+   Saat fitur deteksi dijalankan pertama kali dengan `ultralytics` terpasang, bobot `yolov8n.pt` akan dimuat otomatis. Jika `ultralytics` belum terpasang, aplikasi tetap berjalan menggunakan mode simulasi ROI.
 
-3. **Jalankan aplikasi Web Streamlit:**
+3. Jalankan server Streamlit:
    ```bash
    streamlit run app.py
    ```
-   Aplikasi akan otomatis terbuka di browser pada alamat `http://localhost:8501`.
+   Buka alamat lokal yang ditampilkan di terminal (umumnya `http://localhost:8501`).
